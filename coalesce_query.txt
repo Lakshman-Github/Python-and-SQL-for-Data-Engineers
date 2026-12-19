@@ -1,0 +1,4 @@
+select 
+employee_name,
+coalesce(NULL, 0) as primary_contact
+from employees;
